@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Karo4 Privacy Policy | SEU Studios</title>
-  <meta name="description" content="Privacy Policy for the Karo4 Android puzzle game by SEU Studios: offline-playable design, local game saves, Firebase Analytics usage statistics you can turn off in Settings, without any advertising ID, and permission transparency.">
+  <meta name="description" content="Privacy Policy for the Karo4 Android puzzle game by SEU Studios: local game saves, Firebase Analytics usage statistics you can turn off in Settings, without any advertising ID, and permission transparency.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F1E9">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131822">
   <link rel="alternate" hreflang="tr" href="../">
@@ -87,7 +87,7 @@
     </div>
 
     <ul class="summary" aria-label="At a glance">
-      <li class="c-jade"><strong>Playable offline</strong>All five modes—including the Daily board—work seamlessly with no internet connection.</li>
+      <li class="c-jade"><strong>No account</strong>There is no sign-up or sign-in; the app never asks for your name, email or phone number.</li>
       <li class="c-cobalt"><strong>Local-only game saves</strong>In-progress boards, high scores, and preferences stay exclusively on your phone.</li>
       <li class="c-saffron"><strong>No ads · No AD_ID</strong>Version 1.0.0 contains zero ad SDKs and strips the Android Advertising ID (<code>AD_ID</code>) permission.</li>
       <li class="c-coral"><strong>Usage statistics, off with one tap</strong>On by default to help improve the game. Turn them off in <strong>Settings &gt; Usage Statistics</strong> and nothing is sent.</li>
@@ -126,7 +126,7 @@
         <ul>
           <li>There is no account creation, sign-in, username, or email collection inside the app.</li>
           <li>SEU Studios does not operate any backend server that receives or stores player profiles or game saves.</li>
-          <li>All five modes—including the date-seeded Daily board—operate 100% offline using deterministic local logic.</li>
+          <li>All five modes—including the date-seeded Daily board—run on your device using deterministic local logic.</li>
           <li>All sound effects and Tempo rhythm loops are synthesized procedurally on-device; no remote media is downloaded.</li>
         </ul>
       </section>
@@ -138,7 +138,7 @@
         <ul>
           <li>Independent in-progress board states across all five modes (Classic, Daily, Casual, Tempo, Zen)</li>
           <li>High scores, highest Classic rank achieved, unlocked Casual ranks, and Tempo track progress</li>
-          <li>Offline Daily streak count and today's best score computed solely from your device clock</li>
+          <li>Daily streak count and today's best score computed solely from your device clock</li>
         </ul>
         <h3>App &amp; Accessibility Preferences</h3>
         <ul>
@@ -177,7 +177,7 @@
         <p>Karo4 never shows a system permission dialog while you play. The app's Android manifest declares only these permissions:</p>
         <ul>
           <li><strong>Vibration (<code>VIBRATE</code>):</strong> haptic feedback when sliding, locking, and matching; can be turned off in <strong>Settings</strong>.</li>
-          <li><strong>Internet and network state (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used only to send Firebase Analytics events over an encrypted connection while usage statistics are on. The whole game is playable offline.</li>
+          <li><strong>Internet and network state (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used only to send Firebase Analytics events over an encrypted connection while usage statistics are on.</li>
           <li><strong>Wake lock (<code>WAKE_LOCK</code>):</strong> added by the Firebase Analytics library and used briefly so pending events can be sent reliably in the background.</li>
         </ul>
         <p>Karo4 does not request the advertising ID (<code>AD_ID</code>), location, camera, microphone, contacts, photo/file access, or notification permissions.</p>
