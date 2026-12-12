@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Karo4 Privacy Policy | SEU Studios</title>
-  <meta name="description" content="Privacy Policy for the Karo4 Android puzzle game by SEU Studios: offline-playable design, local game saves, consent-based Firebase Analytics usage statistics without any advertising ID, and permission transparency.">
+  <meta name="description" content="Privacy Policy for the Karo4 Android puzzle game by SEU Studios: offline-playable design, local game saves, Firebase Analytics usage statistics you can turn off in Settings, without any advertising ID, and permission transparency.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F1E9">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131822">
   <link rel="alternate" hreflang="tr" href="../">
@@ -53,7 +53,7 @@
     <div class="hero">
       <p class="eyebrow">Android game · Ad-Free</p>
       <h1>Privacy Policy</h1>
-      <p class="lead">This policy explains which game saves Karo4 by SEU Studios stores locally on your device, how Google Analytics for Firebase usage statistics work only if you allow them, and how you control your data.</p>
+      <p class="lead">This policy explains which game saves Karo4 by SEU Studios stores locally on your device, how Google Analytics for Firebase usage statistics work and how to turn them off, and how you control your data.</p>
       <ul class="meta">
         <li><strong>Last updated:</strong> <time datetime="2026-12-12">December 12, 2026</time></li>
         <li><strong>Package ID:</strong> <code>com.seustudios.karo4</code></li>
@@ -74,7 +74,7 @@
       <li class="c-jade"><strong>Playable offline</strong>All five modes—including the Daily board—work seamlessly with no internet connection.</li>
       <li class="c-cobalt"><strong>Local-only game saves</strong>In-progress boards, high scores, and preferences stay exclusively on your phone.</li>
       <li class="c-saffron"><strong>No ads · No AD_ID</strong>Version 1.0.0 contains zero ad SDKs and strips the Android Advertising ID (<code>AD_ID</code>) permission.</li>
-      <li class="c-coral"><strong>Usage statistics only with your consent</strong>You are asked on first launch; if you don't allow it, nothing is sent. Change your choice anytime in <strong>Settings &gt; Usage Statistics</strong>.</li>
+      <li class="c-coral"><strong>Usage statistics, off with one tap</strong>On by default to help improve the game. Turn them off in <strong>Settings &gt; Usage Statistics</strong> and nothing is sent.</li>
     </ul>
 
     <nav class="toc" aria-labelledby="toc-title">
@@ -135,12 +135,12 @@
       <section id="ads-sdks" class="c-saffron" aria-labelledby="ads-sdks-title">
         <h2 id="ads-sdks-title"><span class="tile-badge" aria-hidden="true">04</span>Ads and Usage Statistics (Google Analytics for Firebase)</h2>
         <p>Karo4 is completely free and ad-free. It contains no ad network SDKs (such as AdMob or Unity Ads), and your data is never used or shared for advertising.</p>
-        <p>To improve difficulty balance, tutorial pacing, and stability, we use <strong>Google Analytics for Firebase</strong>, provided by Google. It runs <strong>only if you allow it</strong>:</p>
+        <p>To improve difficulty balance, tutorial pacing, and stability, we use <strong>Google Analytics for Firebase</strong>, provided by Google. It is <strong>on by default</strong> and under your control:</p>
         <ul>
-          <li>You are asked the first time you open the app. If you tap <strong>Don't allow</strong> or close the prompt with the Back button, no usage data is collected or sent.</li>
-          <li>You can change your choice anytime with <strong>Settings &gt; Usage Statistics</strong>. Turning it off stops collection and deletes the analytics ID and any unsent analytics data on your device.</li>
+          <li>Turn it off anytime with <strong>Settings &gt; Usage Statistics</strong>. Collection stops, and the analytics ID and any unsent analytics data on your device are deleted; your choice is kept on later launches.</li>
+          <li>While it is off, the app sends no usage data to Google, and the whole game keeps working.</li>
         </ul>
-        <h3>Data processed if you allow it</h3>
+        <h3>Data processed while usage statistics are on</h3>
         <ul>
           <li><strong>In-game interactions:</strong> which mode is opened, tutorial completed or skipped, rank-ups, powers and Undo used, game-over summary (score, moves, duration, longest chain), Daily Board streak, Tempo track completion, chosen theme and language.</li>
           <li><strong>Automatic app events:</strong> first open, session start, and engagement time.</li>
@@ -161,7 +161,7 @@
         <p>Karo4 never shows a system permission dialog while you play. The app's Android manifest declares only these permissions:</p>
         <ul>
           <li><strong>Vibration (<code>VIBRATE</code>):</strong> haptic feedback when sliding, locking, and matching; can be turned off in <strong>Settings</strong>.</li>
-          <li><strong>Internet and network state (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used only to send Firebase Analytics events over an encrypted connection if you allowed usage statistics. The whole game is playable offline.</li>
+          <li><strong>Internet and network state (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used only to send Firebase Analytics events over an encrypted connection while usage statistics are on. The whole game is playable offline.</li>
           <li><strong>Wake lock (<code>WAKE_LOCK</code>):</strong> added by the Firebase Analytics library and used briefly so pending events can be sent reliably in the background.</li>
         </ul>
         <p>Karo4 does not request the advertising ID (<code>AD_ID</code>), location, camera, microphone, contacts, photo/file access, or notification permissions.</p>
@@ -193,16 +193,16 @@
         <h2 id="security-title"><span class="tile-badge" aria-hidden="true">09</span>Data Security</h2>
         <ul>
           <li>Local game saves are written atomically to prevent corruption, kept in Android's app-private storage, and benefit from your device's storage encryption.</li>
-          <li>If you allowed usage statistics, Firebase Analytics events are encrypted in transit to Google's servers with TLS/HTTPS.</li>
+          <li>While usage statistics are on, Firebase Analytics events are encrypted in transit to Google's servers with TLS/HTTPS.</li>
         </ul>
       </section>
 
       <section id="rights" class="c-saffron" aria-labelledby="rights-title">
         <h2 id="rights-title"><span class="tile-badge" aria-hidden="true">10</span>Legal Basis, Transfers, and Your Rights</h2>
         <h3>Legal basis</h3>
-        <p>Usage statistics are processed only on the basis of your <strong>explicit consent</strong> (KVKK Art. 5(1), GDPR Art. 6(1)(a)). You can withdraw consent anytime in Settings; withdrawal does not affect the lawfulness of earlier processing. Game saves stay on your device only so the game can work and are never sent to us.</p>
+        <p>Usage statistics are processed on the basis of our <strong>legitimate interest</strong> in improving the game (KVKK Art. 5(2)(f), GDPR Art. 6(1)(f)), using pseudonymous, minimal data that does not directly identify you. You can object anytime by turning off <strong>Settings &gt; Usage Statistics</strong>. Game saves stay on your device only so the game can work and are never sent to us.</p>
         <h3>International transfers</h3>
-        <p>Google Analytics for Firebase data is processed on servers of Google LLC and its affiliates, which may be located outside Türkiye and the European Economic Area (mainly in the United States). This transfer relies on your consent to usage statistics and on the standard contractual clauses in Google's data processing terms.</p>
+        <p>Google Analytics for Firebase data is processed on servers of Google LLC and its affiliates, which may be located outside Türkiye and the European Economic Area (mainly in the United States). This transfer relies on the standard contractual clauses in Google's data processing terms, under KVKK Art. 9 and the GDPR.</p>
         <h3>Your rights</h3>
         <p>Under KVKK Art. 11 and the GDPR, you have the right to:</p>
         <ul>
@@ -210,7 +210,7 @@
           <li>learn the purpose of processing and whether data is used accordingly,</li>
           <li>know the third parties to whom data is transferred,</li>
           <li>request correction, deletion, or destruction of incomplete or inaccurate data, and notification of these actions to recipients,</li>
-          <li>withdraw consent and object to processing,</li>
+          <li>object to processing (also possible with the switch in Settings),</li>
           <li>claim compensation for damage caused by unlawful processing,</li>
           <li>lodge a complaint with the Turkish Personal Data Protection Authority or the data protection authority in your country.</li>
         </ul>
@@ -219,7 +219,7 @@
 
       <section id="children" class="c-plum" aria-labelledby="children-title">
         <h2 id="children-title"><span class="tile-badge" aria-hidden="true">11</span>Children's Privacy</h2>
-        <p>Karo4's content is an abstract puzzle suitable for all ages (PEGI 3), but the game is not designed for children and is offered on Google Play to users aged 13 and over. If you learn that a child under 13 has allowed usage statistics, email us and we will have the related data deleted. The app shows no ads and contains no external links.</p>
+        <p>Karo4's content is an abstract puzzle suitable for all ages (PEGI 3), but the game is not designed for children and is offered on Google Play to users aged 13 and over. If you learn that usage statistics are on for a child under 13, you can turn them off in Settings, or email us and we will have the related data deleted. The app shows no ads; the only external link, in Settings, is this privacy policy.</p>
       </section>
 
       <section id="hosting" class="c-slate" aria-labelledby="hosting-title">
