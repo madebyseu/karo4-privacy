@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Karo4 Gizlilik Politikası | SEU Studios</title>
-  <meta name="description" content="SEU Studios tarafından geliştirilen Karo4 Android oyununun gizlilik politikası: çevrimdışı oynanış, cihazda saklanan oyun kayıtları, yalnızca izninizle çalışan, reklam kimliği kullanmayan Firebase Analytics kullanım istatistikleri ve izin şeffaflığı.">
+  <meta name="description" content="SEU Studios tarafından geliştirilen Karo4 Android oyununun gizlilik politikası: çevrimdışı oynanış, cihazda saklanan oyun kayıtları, Ayarlar'dan kapatılabilen, reklam kimliği kullanmayan Firebase Analytics kullanım istatistikleri ve izin şeffaflığı.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F1E9">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131822">
   <link rel="alternate" hreflang="tr" href="./">
@@ -53,7 +53,7 @@
     <div class="hero">
       <p class="eyebrow">Android oyunu · Reklamsız</p>
       <h1>Gizlilik Politikası</h1>
-      <p class="lead">Bu politika, SEU Studios tarafından geliştirilen Karo4 Android oyununun cihazınızda hangi oyun kayıtlarını tuttuğunu, yalnızca izin verirseniz çalışan Google Analytics for Firebase kullanım istatistiklerini ve verilerinizi nasıl yönetebileceğinizi açıklar.</p>
+      <p class="lead">Bu politika, SEU Studios tarafından geliştirilen Karo4 Android oyununun cihazınızda hangi oyun kayıtlarını tuttuğunu, Ayarlar'dan kapatabileceğiniz Google Analytics for Firebase kullanım istatistiklerini ve verilerinizi nasıl yönetebileceğinizi açıklar.</p>
       <ul class="meta">
         <li><strong>Son güncelleme:</strong> <time datetime="2026-12-12">12 Aralık 2026</time></li>
         <li><strong>Uygulama paketi:</strong> <code>com.seustudios.karo4</code></li>
@@ -74,7 +74,7 @@
       <li class="c-jade"><strong>İnternetsiz oynanabilir</strong>Beş oyun modunun tamamı uçakta ve çevrimdışı ortamlarda kesintisiz çalışır.</li>
       <li class="c-cobalt"><strong>Oyun kayıtları cihazda</strong>Yarım kalan tahtalar, skorlar ve ayarlar yalnızca telefonunuzda saklanır; sunucuya gönderilmez.</li>
       <li class="c-saffron"><strong>Reklam yok · AD_ID yok</strong>v1.0.0'da reklam SDK'sı yoktur; Android Reklam Kimliği (<code>AD_ID</code>) izni uygulamadan kaldırılmıştır.</li>
-      <li class="c-coral"><strong>Kullanım istatistikleri yalnızca izninizle</strong>İlk açılışta sorulur; izin vermezseniz hiçbir veri gönderilmez. Kararınızı <strong>Ayarlar &gt; Kullanım İstatistikleri</strong> ile istediğiniz an değiştirebilirsiniz.</li>
+      <li class="c-coral"><strong>Kullanım istatistikleri, tek dokunuşla kapatılabilir</strong>Oyunu geliştirmek için varsayılan olarak açıktır. <strong>Ayarlar &gt; Kullanım İstatistikleri</strong> ile kapattığınızda hiçbir veri gönderilmez.</li>
     </ul>
 
     <nav class="toc" aria-labelledby="toc-baslik">
@@ -135,12 +135,12 @@
       <section id="reklam-sdk" class="c-saffron" aria-labelledby="reklam-sdk-baslik">
         <h2 id="reklam-sdk-baslik"><span class="tile-badge" aria-hidden="true">04</span>Reklamlar ve Kullanım İstatistikleri (Google Analytics for Firebase)</h2>
         <p>Karo4 tamamen ücretsiz ve reklamsızdır; uygulamada hiçbir reklam ağı SDK'sı (AdMob, Unity Ads vb.) bulunmaz ve verileriniz reklam amacıyla kullanılmaz veya paylaşılmaz.</p>
-        <p>Oyunun zorluk dengesini, öğretici akışını ve kararlılığını iyileştirmek için Google'ın sağladığı <strong>Google Analytics for Firebase</strong> hizmetini kullanırız. Bu hizmet <strong>yalnızca izin verirseniz</strong> çalışır:</p>
+        <p>Oyunun zorluk dengesini, öğretici akışını ve kararlılığını iyileştirmek için Google'ın sağladığı <strong>Google Analytics for Firebase</strong> hizmetini kullanırız. Bu hizmet <strong>varsayılan olarak açıktır</strong> ve sizin kontrolünüzdedir:</p>
         <ul>
-          <li>Uygulama ilk açıldığında size sorulur. <strong>İzin verme</strong> seçeneğine dokunursanız veya soruyu geri tuşuyla kapatırsanız hiçbir kullanım verisi toplanmaz ve gönderilmez.</li>
-          <li>Kararınızı istediğiniz an <strong>Ayarlar &gt; Kullanım İstatistikleri</strong> anahtarıyla değiştirebilirsiniz. Kapattığınızda toplama durur, cihazdaki analitik kimliği ve henüz gönderilmemiş analitik verileri silinir.</li>
+          <li><strong>Ayarlar &gt; Kullanım İstatistikleri</strong> anahtarıyla istediğiniz an kapatabilirsiniz. Kapattığınızda toplama durur, cihazdaki analitik kimliği ve henüz gönderilmemiş analitik verileri silinir; tercihiniz sonraki açılışlarda da korunur.</li>
+          <li>Kapalıyken uygulama Google'a hiçbir kullanım verisi göndermez; oyunun tamamı bu durumda da eksiksiz çalışır.</li>
         </ul>
-        <h3>İzin verdiğinizde işlenen veriler</h3>
+        <h3>Kullanım istatistikleri açıkken işlenen veriler</h3>
         <ul>
           <li><strong>Oyun içi etkileşimler:</strong> açılan oyun modu, öğreticinin tamamlanması veya atlanması, rütbe yükselişi, kullanılan güç ve Geri Al, oyun sonu özeti (skor, hamle sayısı, süre, en uzun zincir), Günlük Tahta serisi, Tempo parçasının tamamlanması, seçilen tema ve dil.</li>
           <li><strong>Otomatik uygulama olayları:</strong> ilk açılış, oturum başlangıcı ve kullanım süresi.</li>
@@ -161,7 +161,7 @@
         <p>Karo4 çalışma sırasında sizden sistem izni isteyen bir pencere açmaz. Uygulamanın Android manifestinde yalnızca şu izinler bulunur:</p>
         <ul>
           <li><strong>Titreşim (<code>VIBRATE</code>):</strong> Kaydırma, kilit ve eşleşme anlarındaki dokunsal geri bildirim için kullanılır; <strong>Ayarlar</strong>'dan kapatılabilir.</li>
-          <li><strong>İnternet ve ağ durumu (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Yalnızca kullanım istatistiklerine izin verdiyseniz Firebase Analytics olaylarını şifreli bağlantıyla göndermek için kullanılır. Oyunun tamamı internetsiz oynanabilir.</li>
+          <li><strong>İnternet ve ağ durumu (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Yalnızca kullanım istatistikleri açıkken Firebase Analytics olaylarını şifreli bağlantıyla göndermek için kullanılır. Oyunun tamamı internetsiz oynanabilir.</li>
           <li><strong>Uyanık tutma (<code>WAKE_LOCK</code>):</strong> Firebase Analytics kitaplığı tarafından eklenir; bekleyen olayların arka planda güvenle gönderilebilmesi için kısa süreli kullanılır.</li>
         </ul>
         <p>Karo4; reklam kimliği (<code>AD_ID</code>), konum, kamera, mikrofon, rehber, fotoğraf/dosya erişimi veya bildirim izni istemez.</p>
@@ -193,16 +193,16 @@
         <h2 id="guvenlik-baslik"><span class="tile-badge" aria-hidden="true">09</span>Veri Güvenliği</h2>
         <ul>
           <li>Yerel oyun kayıtları, bozulmayı önleyen atomik dosya yazımıyla Android'in uygulamaya özel alanında saklanır ve cihazınızın depolama şifrelemesinden yararlanır.</li>
-          <li>Kullanım istatistiklerine izin verdiyseniz Firebase Analytics olayları Google sunucularına TLS/HTTPS ile şifrelenerek iletilir.</li>
+          <li>Kullanım istatistikleri açıkken Firebase Analytics olayları Google sunucularına TLS/HTTPS ile şifrelenerek iletilir.</li>
         </ul>
       </section>
 
       <section id="haklar" class="c-saffron" aria-labelledby="haklar-baslik">
         <h2 id="haklar-baslik"><span class="tile-badge" aria-hidden="true">10</span>Hukuki Dayanak, Aktarım ve Haklarınız</h2>
         <h3>Hukuki dayanak</h3>
-        <p>Kullanım istatistikleri yalnızca <strong>açık rızanıza</strong> (KVKK m.5/1, GDPR m.6/1-a) dayanılarak işlenir. Rızanızı istediğiniz an Ayarlar'dan geri alabilirsiniz; geri alma, önceki işlemenin hukuka uygunluğunu etkilemez. Cihazdaki oyun kayıtları yalnızca oyunun çalışması için cihazınızda tutulur ve bize iletilmez.</p>
+        <p>Kullanım istatistikleri, oyunu iyileştirme konusundaki <strong>meşru menfaatimize</strong> (KVKK m.5/2-f, GDPR m.6/1-f) dayanılarak, kimliğinizi doğrudan göstermeyen takma adlı verilerle ve en az veriyle işlenir. Bu işlemeye her an <strong>Ayarlar &gt; Kullanım İstatistikleri</strong> anahtarını kapatarak itiraz edebilirsiniz. Cihazdaki oyun kayıtları yalnızca oyunun çalışması için cihazınızda tutulur ve bize iletilmez.</p>
         <h3>Yurt dışına aktarım</h3>
-        <p>Google Analytics for Firebase verileri, Google LLC ve bağlı şirketlerinin Türkiye ve Avrupa Ekonomik Alanı dışında (başta ABD olmak üzere) bulunabilen sunucularında işlenir. Bu aktarım, kullanım istatistiklerine verdiğiniz açık rızaya ve Google'ın veri işleme koşullarında yer alan standart sözleşme hükümlerine dayanır.</p>
+        <p>Google Analytics for Firebase verileri, Google LLC ve bağlı şirketlerinin Türkiye ve Avrupa Ekonomik Alanı dışında (başta ABD olmak üzere) bulunabilen sunucularında işlenir. Bu aktarım, KVKK m.9 ve GDPR kapsamında Google'ın veri işleme koşullarında yer alan standart sözleşme hükümlerine dayanır.</p>
         <h3>Haklarınız</h3>
         <p>KVKK m.11 ve GDPR kapsamında şu haklara sahipsiniz:</p>
         <ul>
@@ -210,7 +210,7 @@
           <li>İşleme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme,</li>
           <li>Verilerin aktarıldığı üçüncü kişileri bilme,</li>
           <li>Eksik veya yanlış işlenmiş verilerin düzeltilmesini, silinmesini veya yok edilmesini isteme ve bu işlemlerin aktarılan kişilere bildirilmesini talep etme,</li>
-          <li>Rızanızı geri alma ve işlemeye itiraz etme,</li>
+          <li>İşlemeye itiraz etme (Ayarlar'daki anahtarla da yapılabilir),</li>
           <li>Kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme,</li>
           <li>Kişisel Verileri Koruma Kurulu'na veya yaşadığınız ülkedeki veri koruma otoritesine şikâyette bulunma.</li>
         </ul>
@@ -219,7 +219,7 @@
 
       <section id="cocuklar" class="c-plum" aria-labelledby="cocuklar-baslik">
         <h2 id="cocuklar-baslik"><span class="tile-badge" aria-hidden="true">11</span>Çocukların Gizliliği</h2>
-        <p>Karo4'ün içeriği her yaşa uygun soyut bir bulmacadır (PEGI 3); ancak oyun çocuklara yönelik olarak tasarlanmamıştır ve Google Play'de 13 yaş ve üzeri kullanıcılara yönelik olarak sunulur. 13 yaşından küçük bir çocuğun kullanım istatistiklerine izin verdiğini fark ederseniz bize yazın; ilgili verilerin silinmesini sağlarız. Uygulama reklam göstermez ve harici bağlantılara yönlendirmez.</p>
+        <p>Karo4'ün içeriği her yaşa uygun soyut bir bulmacadır (PEGI 3); ancak oyun çocuklara yönelik olarak tasarlanmamıştır ve Google Play'de 13 yaş ve üzeri kullanıcılara yönelik olarak sunulur. 13 yaşından küçük bir çocuğun cihazında kullanım istatistiklerinin açık olduğunu fark ederseniz bunu Ayarlar'dan kapatabilirsiniz; ayrıca bize yazarsanız ilgili verilerin silinmesini sağlarız. Uygulama reklam göstermez; Ayarlar'daki tek harici bağlantı bu gizlilik politikasıdır.</p>
       </section>
 
       <section id="barindirma" class="c-slate" aria-labelledby="barindirma-baslik">
