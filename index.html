@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Karo4 Gizlilik Politikası | SEU Studios</title>
-  <meta name="description" content="SEU Studios tarafından geliştirilen Karo4 Android oyununun gizlilik politikası: çevrimdışı oynanış, cihazda saklanan oyun kayıtları, Ayarlar'dan kapatılabilen, reklam kimliği kullanmayan Firebase Analytics kullanım istatistikleri ve izin şeffaflığı.">
+  <meta name="description" content="SEU Studios tarafından geliştirilen Karo4 Android oyununun gizlilik politikası: cihazda saklanan oyun kayıtları, Ayarlar'dan kapatılabilen, reklam kimliği kullanmayan Firebase Analytics kullanım istatistikleri ve izin şeffaflığı.">
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F5F1E9">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#131822">
   <link rel="alternate" hreflang="tr" href="./">
@@ -87,7 +87,7 @@
     </div>
 
     <ul class="summary" aria-label="Kısaca">
-      <li class="c-jade"><strong>İnternetsiz oynanabilir</strong>Beş oyun modunun tamamı uçakta ve çevrimdışı ortamlarda kesintisiz çalışır.</li>
+      <li class="c-jade"><strong>Hesap yok</strong>Üyelik veya giriş yoktur; uygulama ad, e-posta ya da telefon numarası istemez.</li>
       <li class="c-cobalt"><strong>Oyun kayıtları cihazda</strong>Yarım kalan tahtalar, skorlar ve ayarlar yalnızca telefonunuzda saklanır; sunucuya gönderilmez.</li>
       <li class="c-saffron"><strong>Reklam yok · AD_ID yok</strong>v1.0.0'da reklam SDK'sı yoktur; Android Reklam Kimliği (<code>AD_ID</code>) izni uygulamadan kaldırılmıştır.</li>
       <li class="c-coral"><strong>Kullanım istatistikleri, tek dokunuşla kapatılabilir</strong>Oyunu geliştirmek için varsayılan olarak açıktır. <strong>Ayarlar &gt; Kullanım İstatistikleri</strong> ile kapattığınızda hiçbir veri gönderilmez.</li>
@@ -126,7 +126,7 @@
         <ul>
           <li>Uygulamada hesap oluşturma, oturum açma, profil adı veya e-posta girişi yoktur.</li>
           <li>SEU Studios tarafından işletilen, oyuncu verilerini toplayan veya saklayan herhangi bir sunucu yoktur.</li>
-          <li>Günlük Tahta (Daily) dâhil tüm oyun modları, tarih tabanlı yerel üreticiyle tamamen çevrimdışı çalışır.</li>
+          <li>Günlük Tahta (Daily) dâhil tüm oyun modları, tarih tabanlı yerel üreticiyle cihazınızda çalışır.</li>
           <li>Tüm sesler ve Tempo modu ritim müzikleri cihaz içinde prosedürel olarak üretilir; dışarıdan medya indirilmez.</li>
         </ul>
       </section>
@@ -177,7 +177,7 @@
         <p>Karo4 çalışma sırasında sizden sistem izni isteyen bir pencere açmaz. Uygulamanın Android manifestinde yalnızca şu izinler bulunur:</p>
         <ul>
           <li><strong>Titreşim (<code>VIBRATE</code>):</strong> Kaydırma, kilit ve eşleşme anlarındaki dokunsal geri bildirim için kullanılır; <strong>Ayarlar</strong>'dan kapatılabilir.</li>
-          <li><strong>İnternet ve ağ durumu (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Yalnızca kullanım istatistikleri açıkken Firebase Analytics olaylarını şifreli bağlantıyla göndermek için kullanılır. Oyunun tamamı internetsiz oynanabilir.</li>
+          <li><strong>İnternet ve ağ durumu (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Yalnızca kullanım istatistikleri açıkken Firebase Analytics olaylarını şifreli bağlantıyla göndermek için kullanılır.</li>
           <li><strong>Uyanık tutma (<code>WAKE_LOCK</code>):</strong> Firebase Analytics kitaplığı tarafından eklenir; bekleyen olayların arka planda güvenle gönderilebilmesi için kısa süreli kullanılır.</li>
         </ul>
         <p>Karo4; reklam kimliği (<code>AD_ID</code>), konum, kamera, mikrofon, rehber, fotoğraf/dosya erişimi veya bildirim izni istemez.</p>
