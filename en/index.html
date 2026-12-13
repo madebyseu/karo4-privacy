@@ -64,7 +64,7 @@
 
     <ul class="summary" aria-label="At a glance">
       <li class="c-jade"><strong>No account</strong>There is no Karo4 sign-up; the app never asks for your name, email or phone number. Signing in to Google Play Games is optional.</li>
-      <li class="c-cobalt"><strong>Local-only game saves</strong>In-progress boards, high scores, and preferences stay exclusively on your phone.</li>
+      <li class="c-cobalt"><strong>Local-only game saves</strong>In-progress boards, high scores, and preferences are stored on your phone and never sent to SEU Studios. With optional Play Games sign-in, your progress is backed up to your Google account.</li>
       <li class="c-saffron"><strong>No ads · No AD_ID</strong>Karo4 contains zero ad SDKs and strips the Android Advertising ID (<code>AD_ID</code>) permission.</li>
       <li class="c-coral"><strong>Usage statistics, off with one tap</strong>On by default to help improve the game. Turn them off in <strong>Settings &gt; Usage Statistics</strong> and nothing is sent.</li>
     </ul>
@@ -123,7 +123,7 @@
           <li>Selected theme, a record of purchased theme packs (product ID only), achievement progress, app language (TR / EN), and tutorial completion flag</li>
           <li>Audio mix settings (Master / SFX / Ambient / Mute), Haptics, Match Preview Glow, Dynamic Background, and Reduce Motion settings</li>
         </ul>
-        <p class="note">These files contain no personal identifiers and are never transmitted off your device.</p>
+        <p class="note">These files contain no personal identifiers and are never sent to us. They may be backed up to your own Google account only in the two cases described below: Play Games cloud save (section 6) and Android backup (section 9).</p>
       </section>
 
       <section id="ads-sdks" class="c-saffron" aria-labelledby="ads-sdks-title">
@@ -166,6 +166,7 @@
         <h2 id="play-games-title"><span class="tile-badge" aria-hidden="true">06</span>Achievements and Google Play Games</h2>
         <p>Your achievement progress is stored on your device. If you optionally sign in with Google Play Games:</p>
         <ul>
+          <li><strong>Cloud save:</strong> while signed in to Play Games, your game progress (scores, rank, achievements) is stored in the Play Games saved games area of your Google account, so you can continue on another device with the same account. Unfinished games, settings and your analytics choice are not uploaded. SEU Studios cannot access this save; you can delete it from your Play Games profile.</li>
           <li>Achievements you unlock and your end-of-game scores (Classic, Daily, Tempo tracks) are sent to Google Play Games and appear on leaderboards with your Play Games name and avatar.</li>
           <li>Google processes this data under the <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. You can control visibility in your Play Games profile and delete the data from your Play Games profile or Google My Account.</li>
           <li>SEU Studios does not receive your name, email address or Google account details.</li>
@@ -199,7 +200,7 @@
 
       <section id="deletion" class="c-saffron" aria-labelledby="deletion-title">
         <h2 id="deletion-title"><span class="tile-badge" aria-hidden="true">10</span>Retention and Deleting Your Data</h2>
-        <p>Game saves and preferences stay only on your device until you delete them or uninstall the app.</p>
+        <p>Game saves and preferences stay on your device until you delete them or uninstall the app. The Play Games cloud save and the Android backup are kept in your Google account and can be deleted there (sections 6 and 9).</p>
         <p>Usage statistics are kept in Google Analytics for at most <strong>2 months</strong>; event-level data is then deleted automatically. Reports keep only aggregated counts.</p>
         <ul>
           <li>Turning off <strong>Settings &gt; Usage Statistics</strong> stops collection and deletes the analytics ID and any unsent data on your device.</li>
@@ -219,7 +220,7 @@
       <section id="rights" class="c-slate" aria-labelledby="rights-title">
         <h2 id="rights-title"><span class="tile-badge" aria-hidden="true">12</span>Legal Basis, Transfers, and Your Rights</h2>
         <h3>Legal basis</h3>
-        <p>Usage statistics are processed on the basis of our <strong>legitimate interest</strong> in improving the game (KVKK Art. 5(2)(f), GDPR Art. 6(1)(f)), using pseudonymous, minimal data that does not directly identify you. You can object anytime by turning off <strong>Settings &gt; Usage Statistics</strong>. Game saves stay on your device only so the game can work and are never sent to us.</p>
+        <p>Usage statistics are processed on the basis of our <strong>legitimate interest</strong> in improving the game (KVKK Art. 5(2)(f), GDPR Art. 6(1)(f)), using pseudonymous, minimal data that does not directly identify you. You can object anytime by turning off <strong>Settings &gt; Usage Statistics</strong>. Game saves are kept only so the game can work and are never sent to us.</p>
         <h3>International transfers</h3>
         <p>Google Analytics for Firebase data is processed on servers of Google LLC and its affiliates, which may be located outside Türkiye and the European Economic Area (mainly in the United States). This transfer relies on the standard contractual clauses in Google's data processing terms, under KVKK Art. 9 and the GDPR.</p>
         <h3>Your rights</h3>
@@ -248,7 +249,7 @@
 
       <section id="updates" class="c-cobalt" aria-labelledby="updates-title">
         <h2 id="updates-title"><span class="tile-badge" aria-hidden="true">15</span>Policy Updates and Contact</h2>
-        <p>If future versions introduce optional features that change how data is handled (such as cloud sync), this policy will be updated before release and the "Last updated" date at the top will reflect the revision.</p>
+        <p>If future versions introduce optional features that change how data is handled, this policy will be updated before release and the "Last updated" date at the top will reflect the revision.</p>
         <div class="contact-card">
           <span>SEU Studios · Karo4</span>
           <a href="mailto:madebyseu@gmail.com">madebyseu@gmail.com</a>
