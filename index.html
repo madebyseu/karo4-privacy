@@ -49,7 +49,7 @@
       <ul class="meta">
         <li><strong>Son güncelleme:</strong> <time datetime="2026-12-16">16 Aralık 2026</time></li>
         <li><strong>Uygulama paketi:</strong> <code>com.seustudios.karo4</code></li>
-        <li><strong>Sürüm:</strong> 1.8.0</li>
+        <li><strong>Sürüm:</strong> 1.11.0</li>
       </ul>
       <div class="tile-strip" aria-hidden="true">
         <span class="bar c-coral"></span>
@@ -183,11 +183,12 @@
         <p>Karo4 çalışma sırasında sizden sistem izni isteyen bir pencere açmaz. Uygulamanın Android manifestinde yalnızca şu izinler bulunur:</p>
         <ul>
           <li><strong>Titreşim (<code>VIBRATE</code>):</strong> Kaydırma, kilit ve eşleşme anlarındaki dokunsal geri bildirim için kullanılır; <strong>Ayarlar</strong>'dan kapatılabilir.</li>
-          <li><strong>İnternet ve ağ durumu (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Yalnızca kullanım istatistikleri açıkken Firebase Analytics olaylarını şifreli bağlantıyla göndermek, isteğe bağlı tema paketi satın alımlarını Google Play ile doğrulamak ve Google Play Games'e giriş yaptıysanız başarım ve skorları göndermek için kullanılır.</li>
+          <li><strong>İnternet ve ağ durumu (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Yalnızca kullanım istatistikleri açıkken Firebase Analytics olaylarını şifreli bağlantıyla göndermek, isteğe bağlı tema paketi satın alımlarını Google Play ile doğrulamak, Google Play Games'e giriş yaptıysanız başarım ve skorları göndermek ve Google Play'e yeni sürüm olup olmadığını sormak için kullanılır.</li>
           <li><strong>Google Play Faturalandırma (<code>com.android.vending.BILLING</code>):</strong> Google Play Faturalandırma kitaplığı tarafından eklenir; yalnızca siz bir tema paketi satın almak veya satın alımları geri yüklemek istediğinizde kullanılır.</li>
           <li><strong>Uyanık tutma (<code>WAKE_LOCK</code>):</strong> Firebase Analytics kitaplığı tarafından eklenir; bekleyen olayların arka planda güvenle gönderilebilmesi için kısa süreli kullanılır.</li>
         </ul>
         <p>Karo4; reklam kimliği (<code>AD_ID</code>), konum, kamera, mikrofon, rehber, fotoğraf/dosya erişimi veya bildirim izni istemez.</p>
+        <p><strong>Güncelleme kontrolü:</strong> Karo4 her açıldığında ve arka plandan öne geldiğinde, cihazınızdaki Google Play uygulamasına bu cihaz için yeni bir sürüm olup olmadığını sorar. Yeni sürüm varsa oyuna devam etmek için güncellemeniz istenir; güncelleme Google Play'in kendi ekranında yapılır. Bu soruyu Google Play cevaplar ve bunun için cihaz bilgilerini ve uygulamanın sürümünü kendi şartlarına (Google Play Hizmet Şartları) göre kullanır. SEU Studios bu bilgileri almaz ve saklamaz. İnternet yoksa ya da Google Play cevap veremezse oyun her zamanki gibi açılır.</p>
       </section>
 
       <section id="pano" class="c-jade" aria-labelledby="pano-baslik">
